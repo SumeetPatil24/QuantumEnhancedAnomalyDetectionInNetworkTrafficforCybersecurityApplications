@@ -116,9 +116,7 @@ We re-implemented key experiments using **PennyLane + PyTorch**.
 
 ---
 
-## 📷 Visualizations  
-
-(Add these as `images/` in repo)  
+## 📷 Visualizations    
 
 - ![Design Flow Diagram](images/design_flow.png)  
 - ![Quantum Circuit](images/qnn_circuit.png)  
